@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+img {
+  object-fit: contain;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.2s;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 0 10px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header__top {
+  background-color: #393280;
+  color: white;
+  padding: 15px 0;
+}
+
+.header__tel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 22px;
+}
+.header__tel::before {
+  content: "";
+  width: 15px;
+  height: 20px;
+  background-image: url(images/tel.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.header__container-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__social {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header__bottom {
+  padding: 15px 0;
+}
+
+.header__container-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  font-weight: 500;
+  font-size: 20px;
+  color: #111111;
+}
+
+.header__list>li {
+  padding-right: 60px;
+  border-right: 1px solid #d1d1d1;
+}
+
+.hero__container {
+  display: flex;
+}
+
+/* Hero */
+
+.hero {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+}
+
+
+
+.hero__img {
+  width: 480px;
+  height: 450px;
+  float: right;
+}
+
+.hero__text {
+  font-size: 22px;
+  font-weight: 400;
+  color: #393280;
+  margin-right: 40%;
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+.hero__title {
+  color: #393280;
+}
+
+.king__list {
+  align-items: center;
+  display: flex;
+  gap: 60px;
+}
+
+.king__title {
+  color: #393280;
+  font-size: 44px;
+  margin-left: 30px;
+}
+
+.king__subtitle {
+  font-size: 40px;
+  color: #393280;
+}
+
+.king__text {
+  font-size: 22px;
+  font-weight: 350;
+}
+
+.king__list li {
+  align-items: center;
+
+}
+
+.king__descr {
+  font-size: 22px;
+  font-weight: 400;
+  margin-right: auto;
+  margin-left: 40px;
+}
+
+.king__img {
+  width: 1600px;
+
+}
+
+.king__top {
+  align-items: center;
+  display: flex;
+}
+
+.knigi__title {
+  color: #393280;
+  font-size: 44px;
+  margin-left: 90px;
+}
+
+.knigi__text {
+  font-size: 22px;
+  font-weight: 400;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+.knigi__text2 {
+  font-size: 20px;
+  font-weight: 250;
+  margin-left: 170px;
+  margin-right: 100px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.knopka {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 30px;
+  border: 1px solid #020202;
+  border-radius: 5px;
+  background-color: #fff;
+  font-size: 18px;
+  line-height: 150%;
+  color: #020202;
+}
+
+.btn {
+  align-items: center;
+  display: flex;
+}
+
+.btn__text {
+  font-size: 22px;
+  font-weight: 150;
+}
+
+.strelka2 {
+  width: 20px;
+  color: #010101;
+  margin-left: 5px;
+}
+
+.carrie__img {
+  width: 590px;
+  margin-left: 20px;
+  margin-right: 20px;
+  float: left;
+  margin-top: 65px;
+}
+
+.carrie {
+  display: flex;
+  margin-top: 30px;
+}
+
+.carrie__text {
+  margin-left: 10px;
+}
+
+.carrie__title {
+  font-size: 25px;
+}
+
+.roza_marena {
+  display: flex;
+  margin-top: 30px;
+}
+
+.roza_marena__title {
+  font-size: 25px;
+}
+
+.roza_marena__img {
+  width: 590px;
+  margin-left: 20px;
+  margin-right: 20px;
+  float: left;
+  margin-top: 65px;
+}
+
+.roza_marena__text {
+  margin-left: 10px;
+}
+
+.milja {
+  display: flex;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.milja__title {
+  font-size: 25px;
+}
+
+.milja__img {
+  width: 900px;
+  margin-left: 20px;
+  margin-right: 20px;
+  float: left;
+  margin-top: 65px
+}
+
+.milja__text {
+  margin-left: 10px;
+}
+
+.knopka2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 30px;
+  border: 1px solid #020202;
+  border-radius: 5px;
+  background-color: #fff;
+  font-size: 18px;
+  line-height: 150%;
+  color: #020202;
+  margin-left: 1500px;
+}
+
+.strelka1 {
+  width: 20px;
+  color: #010101;
+  margin-left: 5px;
+}
